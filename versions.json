@@ -1,7 +1,7 @@
 {
  "version_numbers": {
    "stable": "3.40",
-   "installer":"0",
+   "installer":"0"
  },
  "install_link": {
    "stable": "https://github.com/ShortyReps/Buttstrapper/releases/latest/download/Buttstrap.exe",
