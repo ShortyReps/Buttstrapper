@@ -4,7 +4,7 @@
    "installer":"0",
  },
  "install_link": {
-   "stable": "https://github.com/ShortyReps/Buttstrapper/releases/latest/download/ButtstrapInstaller.exe",
-   "installer": "https://github.com/ShortyReps/Buttstrapper/releases/latest/download/Buttstrap.exe"
+   "stable": "https://github.com/ShortyReps/Buttstrapper/releases/latest/download/Buttstrap.exe",
+   "installer": "https://github.com/ShortyReps/Buttstrapper/releases/latest/download/ButtstrapInstaller.exe"
  }
 }
