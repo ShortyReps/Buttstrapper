@@ -1,6 +1,6 @@
 {
  "version_numbers": {
-   "stable": "3.61 This version appears to be a BETA build, ALL DATA will be DELETED upon reinstallation to comply with our TOS. If you have an older, stable version of Buttstrap avaliable, please use that one to update.",
+   "stable": "3.60",
    "installer":"0"
  },
  "install_link": {
